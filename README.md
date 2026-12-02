@@ -1,6 +1,6 @@
 ### Vem pro IME
 
-Comissão de divulgação dos cursos de graduação do Instituto de Matemática e Estatística da Universidade Federal de Uberlândia ([IME/UFU](https://www.ime.ufu.br)), em Uberlândia, Minas Gerais.
+Comissão de Divulgação dos Cursos de Graduação do Instituto de Matemática e Estatística da UFU ([IME/UFU](https://www.ime.ufu.br)), em Uberlândia, Minas Gerais.
 
 A gente faz páginas e materiais pra apresentar os cursos do IME a quem está no ensino médio: o que se aprende, onde dá pra trabalhar e como entrar. Universidade pública e gratuita. Esta conta não é um canal oficial do IME nem da UFU; editais, grades e informações oficiais estão no [site do IME](https://www.ime.ufu.br).
 
